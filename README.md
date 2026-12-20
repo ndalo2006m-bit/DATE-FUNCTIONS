@@ -2,8 +2,6 @@
 
 # SQL Date Functions
 
-# SQL Date Functions
-
 ## 1. Project Overview
 
 This project focuses on practising SQL date functions using Databricks SQL. It explores how date information can be extracted, formatted, converted and calculated to organise and analyse time-based data.
